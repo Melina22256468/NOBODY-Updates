@@ -1,0 +1,10 @@
+{
+  "version": "0.99.7",
+  "notes": "Update Center",
+  "windows": {
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.7/NOBODY_Setup.exe"
+  },
+  "android": {
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.7/NOBODY.apk"
+  }
+}
