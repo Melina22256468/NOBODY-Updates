@@ -1,12 +1,12 @@
 {
-  "version": "0.99.9",
-  "notes": "Integrierter Auto-Updater",
+  "version": "0.99.10",
+  "notes": "CCTV-Hauptmenue im Vollbild",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.9/NOBODY_Setup.exe",
-    "sha256": "9c5f15b085d3d5840341e05056ac428fb746d50d73f11dd544b81f4998530820"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.10/NOBODY_Setup.exe",
+    "sha256": "5041bfee8daec477268d29f996a1123d027212ea4647b9d79e04b71ae22c4ddb"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.9/NOBODY.apk",
-    "sha256": "dbc8a98000fa1e71f817b783fb1241ed4c76effac012b1981569a37a36af18df"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.10/NOBODY.apk",
+    "sha256": "f1bc15092ccae7fee9c7451842a24df66337f8dca0d3a1e64e3499265d35c06e"
   }
 }
