@@ -1,12 +1,12 @@
 {
-  "version": "0.99.11",
-  "notes": "SYSTEM CONTROL: getrennte Menues und Android-Beenden",
+  "version": "0.99.13",
+  "notes": "SYSTEM LINK: Vollbild-Systemmenues fuer Windows und Android.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.11/NOBODY_Setup.exe",
-    "sha256": "b6ca5ac1d891158f7a79da38fa3d06e64c5253c657ea34b70c5a8c28c7c1a0dd"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.13/NOBODY_Setup.exe",
+    "sha256": "aecbb5d78de1ef291550eb92512ac60ed56fd52914ea594dc1de51dfdbda342a"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.11/NOBODY.apk",
-    "sha256": "7b62ad848c8a29dbd7a9cb0aec338f7588a2ae69f65c86293a018c93ea0639e2"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.13/NOBODY.apk",
+    "sha256": "983dfeaab0ed67d8c225f8f202080e532fa27b362498726066a1d184071aa88b"
   }
 }
