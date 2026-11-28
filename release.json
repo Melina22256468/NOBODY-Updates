@@ -1,12 +1,12 @@
 {
-  "version": "0.99.21",
-  "notes": "THE DARK TRUTH: Neue optionale Storygespraeche.",
+  "version": "0.99.22",
+  "notes": "NIGHTMARE PROTOCOL: Neue Offline-Horrormedien.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.21/NOBODY_Setup.exe",
-    "sha256": "8e3498bd2dfffd9bcb24cd30e8422f89181f4903085c05851684acf4fa08f410"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.22/NOBODY_Setup.exe",
+    "sha256": "348d5af8ee6cd4e1c12f3ea26a535789b33c46c0d4f3963086af9b312e3926aa"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.21/NOBODY.apk",
-    "sha256": "a369c5bafe3ed20ac2877370b44bcac3610c0163afd10ec329b5d8cad195602c"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.22/NOBODY.apk",
+    "sha256": "d268cdd50be5354ae06c2a873d24a71194156afebcf383761326942e8e12f1d8"
   }
 }
