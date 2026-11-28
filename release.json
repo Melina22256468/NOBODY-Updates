@@ -1,12 +1,12 @@
 {
-  "version": "0.99.14",
-  "notes": "SYSTEM REPAIR: Native Android-Installationssession und Systemdiagnose.",
+  "version": "0.99.15",
+  "notes": "SYSTEM ISOLATION: Eigenstaendige Vollbildseiten und Android-Updatertest.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.14/NOBODY_Setup.exe",
-    "sha256": "db339472f98ecf03fcb61767b10fa1b8cf39ff6aacb68aba99d2686d65dd6806"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.15/NOBODY_Setup.exe",
+    "sha256": "05bc2694e848461d1498dc437fe1c5af71f29c264fa3722016a9e47e7947a1ad"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.14/NOBODY.apk",
-    "sha256": "bc1a30651600ea565cd3f583f055d3865424c6fe4fa1bf2dd1bf4d7c834fde7f"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.15/NOBODY.apk",
+    "sha256": "c13887ccb76910aa472b431c2408fba62616a9fe58c5d2453fb39e8adad2d99b"
   }
 }
