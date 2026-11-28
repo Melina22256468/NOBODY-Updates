@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
-  "notes": "DIGITAL DECEPTION: Storygebundene Nachrichtenmanipulationen und Signalstatus.",
+  "version": "1.2.0",
+  "notes": "HIDDEN FILES: Vier lokale Archivrätsel und gespeicherte Freigaben.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.1.0/NOBODY_Setup.exe",
-    "sha256": "21f4cf94ad853494693d00bddced1fae8d5b2754cc89b99fb24dfb56d20a0c45"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.2.0/NOBODY_Setup.exe",
+    "sha256": "02d9b07a83a710dc379292e0772eb2b81d34bac6fa77a34febb98c9dee24ec62"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.1.0/NOBODY.apk",
-    "sha256": "20edddf0bebfc681a5112a0f6e5b266414ebee54f2e9e94523100a59adbd08b1"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.2.0/NOBODY.apk",
+    "sha256": "0cfa7cc52bfb559d23d9cf3e0292dec75f53fa8b83f9625ab1f13fa52f0ea083"
   }
 }
