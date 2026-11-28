@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "notes": "HIDDEN FILES: Vier lokale Archivrätsel und gespeicherte Freigaben.",
+  "version": "1.3.0",
+  "notes": "FRACTURED MINDS: Sechs entscheidungs- und vertrauensabhängige Folgegespräche.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.2.0/NOBODY_Setup.exe",
-    "sha256": "02d9b07a83a710dc379292e0772eb2b81d34bac6fa77a34febb98c9dee24ec62"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.3.0/NOBODY_Setup.exe",
+    "sha256": "ed725ae121f5fb7e6de8e30d2b7de2a38efb6e4ba9112b2be934ce034f707d67"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.2.0/NOBODY.apk",
-    "sha256": "0cfa7cc52bfb559d23d9cf3e0292dec75f53fa8b83f9625ab1f13fa52f0ea083"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.3.0/NOBODY.apk",
+    "sha256": "91b9f35685fa2618e5c0f1846c705ad23490fd65a6509d942530f3a203a13e85"
   }
 }
