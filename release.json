@@ -1,12 +1,12 @@
 {
-  "version": "0.99.13",
-  "notes": "SYSTEM LINK: Vollbild-Systemmenues fuer Windows und Android.",
+  "version": "0.99.14",
+  "notes": "SYSTEM REPAIR: Native Android-Installationssession und Systemdiagnose.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.13/NOBODY_Setup.exe",
-    "sha256": "aecbb5d78de1ef291550eb92512ac60ed56fd52914ea594dc1de51dfdbda342a"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.14/NOBODY_Setup.exe",
+    "sha256": "db339472f98ecf03fcb61767b10fa1b8cf39ff6aacb68aba99d2686d65dd6806"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.13/NOBODY.apk",
-    "sha256": "983dfeaab0ed67d8c225f8f202080e532fa27b362498726066a1d184071aa88b"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.14/NOBODY.apk",
+    "sha256": "bc1a30651600ea565cd3f583f055d3865424c6fe4fa1bf2dd1bf4d7c834fde7f"
   }
 }
