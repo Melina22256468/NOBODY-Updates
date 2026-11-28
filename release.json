@@ -1,12 +1,12 @@
 {
-  "version": "0.99.22",
-  "notes": "NIGHTMARE PROTOCOL: Neue Offline-Horrormedien.",
+  "version": "0.99.23",
+  "notes": "FINAL INTEGRITY: Spielstand-Wiederherstellung und Medienstabilitaet.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.22/NOBODY_Setup.exe",
-    "sha256": "348d5af8ee6cd4e1c12f3ea26a535789b33c46c0d4f3963086af9b312e3926aa"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.23/NOBODY_Setup.exe",
+    "sha256": "a7a1f81a1cbe04e39e1476dac65ff24a11d705b2c13900ac3187cd853648cfe8"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.22/NOBODY.apk",
-    "sha256": "d268cdd50be5354ae06c2a873d24a71194156afebcf383761326942e8e12f1d8"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.23/NOBODY.apk",
+    "sha256": "092142df94d80be7710858f902135e7a155334d2a0ddcc164c8c8db993553209"
   }
 }
