@@ -1,12 +1,12 @@
 {
-  "version": "0.99.16",
-  "notes": "SYSTEM ALIGNMENT: Einstellungen im Vollbild korrigiert.",
+  "version": "0.99.17",
+  "notes": "SIGNAL DISTORTION: Messenger und automatisches Scrollen.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.16/NOBODY_Setup.exe",
-    "sha256": "c65e34820dca65f33c6a96b83b2ce16b04d8d09663f83c7b07177d099adc618b"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.17/NOBODY_Setup.exe",
+    "sha256": "f465910ecefb30f1e0e4bab3da1d2938fc13ea5d6aa1798356b627e1f38749b9"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.16/NOBODY.apk",
-    "sha256": "51c71f04a83e19459750914df91e1c64768191af77e088c09d91d0709b82b024"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.17/NOBODY.apk",
+    "sha256": "18bb4b4f0293eae087db36f5aaeb7cb447e5368456f1b5514114517959bf4b68"
   }
 }
