@@ -1,12 +1,12 @@
 {
-  "version": "1.3.0",
-  "notes": "FRACTURED MINDS: Sechs entscheidungs- und vertrauensabhängige Folgegespräche.",
+  "version": "1.4.0",
+  "notes": "AFTER MIDNIGHT: Nachtgespräche, neue Aufnahmen und optionale Nachtgeräusche.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.3.0/NOBODY_Setup.exe",
-    "sha256": "ed725ae121f5fb7e6de8e30d2b7de2a38efb6e4ba9112b2be934ce034f707d67"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.4.0/NOBODY_Setup.exe",
+    "sha256": "346d7a67d3f15d202c737436327c09f09419a6a10efdcc46ac5ea79c7d60e7cf"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.3.0/NOBODY.apk",
-    "sha256": "91b9f35685fa2618e5c0f1846c705ad23490fd65a6509d942530f3a203a13e85"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.4.0/NOBODY.apk",
+    "sha256": "f027013ecd6f1a6e4e729095fae6bbc242226811a39c23fd8ba3c8a76a3b31f9"
   }
 }
