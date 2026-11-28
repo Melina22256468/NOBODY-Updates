@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "notes": "THE FIRST CONTACT: Erste Vollversion, finaler Startbildschirm und Credits.",
+  "version": "1.0.1",
+  "notes": "SYSTEM STABILITY: Weniger redundante Speichervorgaenge und Kalender-Checkpoints.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.0/NOBODY_Setup.exe",
-    "sha256": "2e0131d4af9eb811e73cb10e07ca982c0b539320130c298a6dfccb6fc9a544bb"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.1/NOBODY_Setup.exe",
+    "sha256": "fb4e5ec9e3badf731ee7d552d4115d1ea3805f11b86a9d5dc71814e1608c3795"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.0/NOBODY.apk",
-    "sha256": "9cf465fa6ecc92a0e9b88c258b41b26e526c5fbc246aecfbcd0d540b29f87773"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.1/NOBODY.apk",
+    "sha256": "d22ce74f32529c389cc84e71ec9fa199841e543d9494b5903b8adbb400045021"
   }
 }
