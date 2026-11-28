@@ -1,12 +1,12 @@
 {
-  "version": "0.99.17",
-  "notes": "SIGNAL DISTORTION: Messenger und automatisches Scrollen.",
+  "version": "0.99.18",
+  "notes": "UNKNOWN CALLER: Vollbildanrufe, Klingelton und Audioansicht.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.17/NOBODY_Setup.exe",
-    "sha256": "f465910ecefb30f1e0e4bab3da1d2938fc13ea5d6aa1798356b627e1f38749b9"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.18/NOBODY_Setup.exe",
+    "sha256": "56475e8a5a8dfbb39cf90b8f499dee78adbbe9e49767a25390e6284e65862583"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.17/NOBODY.apk",
-    "sha256": "18bb4b4f0293eae087db36f5aaeb7cb447e5368456f1b5514114517959bf4b68"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.18/NOBODY.apk",
+    "sha256": "ced9902a830100a9108bb29c8f796aa7e8c81345f04e7e24591a0da83ca8e7f5"
   }
 }
