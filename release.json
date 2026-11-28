@@ -1,12 +1,12 @@
 {
-  "version": "0.99.20",
-  "notes": "CONSEQUENCES: Zeitversetzte Reaktionen auf gespeicherte Entscheidungen.",
+  "version": "0.99.21",
+  "notes": "THE DARK TRUTH: Neue optionale Storygespraeche.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.20/NOBODY_Setup.exe",
-    "sha256": "a80b5317b8c0f24bacb468aa8a727db8a4962c2ae1b34c3b94b23d9e1c75ecc6"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.21/NOBODY_Setup.exe",
+    "sha256": "8e3498bd2dfffd9bcb24cd30e8422f89181f4903085c05851684acf4fa08f410"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.20/NOBODY.apk",
-    "sha256": "6c66f147cce3aac6ab7181badfe528ef0569adc085cdf2d00133a00dd7b09d3a"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.21/NOBODY.apk",
+    "sha256": "a369c5bafe3ed20ac2877370b44bcac3610c0163afd10ec329b5d8cad195602c"
   }
 }
