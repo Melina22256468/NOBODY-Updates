@@ -1,12 +1,12 @@
 {
-  "version": "0.99.18",
-  "notes": "UNKNOWN CALLER: Vollbildanrufe, Klingelton und Audioansicht.",
+  "version": "0.99.19",
+  "notes": "CORRUPTED EVIDENCE: Vollbildarchiv, Medienfilter und Beweisdetails.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.18/NOBODY_Setup.exe",
-    "sha256": "56475e8a5a8dfbb39cf90b8f499dee78adbbe9e49767a25390e6284e65862583"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.19/NOBODY_Setup.exe",
+    "sha256": "c11b7f68c23b1bd474021049feb3c34f8fa42089dc579f84169feff77aeea308"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.18/NOBODY.apk",
-    "sha256": "ced9902a830100a9108bb29c8f796aa7e8c81345f04e7e24591a0da83ca8e7f5"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.19/NOBODY.apk",
+    "sha256": "3d1a23908b34caca310aacb308fe9bc82a6246b907493afa92e9875f17d565c1"
   }
 }
