@@ -1,12 +1,12 @@
 {
-  "version": "0.99.23",
-  "notes": "FINAL INTEGRITY: Spielstand-Wiederherstellung und Medienstabilitaet.",
+  "version": "1.0.0",
+  "notes": "THE FIRST CONTACT: Erste Vollversion, finaler Startbildschirm und Credits.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.23/NOBODY_Setup.exe",
-    "sha256": "a7a1f81a1cbe04e39e1476dac65ff24a11d705b2c13900ac3187cd853648cfe8"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.0/NOBODY_Setup.exe",
+    "sha256": "2e0131d4af9eb811e73cb10e07ca982c0b539320130c298a6dfccb6fc9a544bb"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v0.99.23/NOBODY.apk",
-    "sha256": "092142df94d80be7710858f902135e7a155334d2a0ddcc164c8c8db993553209"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.0.0/NOBODY.apk",
+    "sha256": "9cf465fa6ecc92a0e9b88c258b41b26e526c5fbc246aecfbcd0d540b29f87773"
   }
 }
