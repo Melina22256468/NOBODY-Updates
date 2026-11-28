@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
-  "notes": "AFTER MIDNIGHT: Nachtgespräche, neue Aufnahmen und optionale Nachtgeräusche.",
+  "version": "1.5.0",
+  "notes": "THE LOST SUBJECT: Rekonstruktion der Vorgeschichte und neue Archivprotokolle.",
   "windows": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.4.0/NOBODY_Setup.exe",
-    "sha256": "346d7a67d3f15d202c737436327c09f09419a6a10efdcc46ac5ea79c7d60e7cf"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.5.0/NOBODY_Setup.exe",
+    "sha256": "3d3954e377a759f88644b26881638beeefda7827f83278bc2735657d6626a78c"
   },
   "android": {
-    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.4.0/NOBODY.apk",
-    "sha256": "f027013ecd6f1a6e4e729095fae6bbc242226811a39c23fd8ba3c8a76a3b31f9"
+    "url": "https://github.com/Melina22256468/NOBODY-Updates/releases/download/v1.5.0/NOBODY.apk",
+    "sha256": "e4b9466f48b045c259e5eaf18538efc9737b4da17f86e150c3a3b20946018f55"
   }
 }
